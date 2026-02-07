@@ -1,0 +1,120 @@
+1092023 Turno Mañana: Normal
+1092023 Turno Tarde: Normal
+1092023 Turno Noche: Normal
+
+2092023 Turno Mañana: Baja
+2092023 Turno Tarde: Normal
+2092023 Turno Noche: Alta
+
+3092023 Turno Mañana: Normal
+3092023 Turno Tarde: Alta
+3092023 Turno Noche: Normal
+
+4092023 Turno Mañana: Baja
+4092023 Turno Tarde: Alta
+4092023 Turno Noche: Normal
+
+5092023 Turno Mañana: Alta
+5092023 Turno Tarde: Normal
+5092023 Turno Noche: Baja
+
+6092023 Turno Mañana: Normal
+6092023 Turno Tarde: Normal
+6092023 Turno Noche: Alta
+
+7092023 Turno Mañana: Baja
+7092023 Turno Tarde: Normal
+7092023 Turno Noche: Alta
+
+8092023 Turno Mañana: Normal
+8092023 Turno Tarde: Alta
+8092023 Turno Noche: Alta
+
+9092023 Turno Mañana: Baja
+9092023 Turno Tarde: Normal
+9092023 Turno Noche: Alta
+
+10092023 Turno Mañana: Normal
+10092023 Turno Tarde: Normal
+10092023 Turno Noche: Normal
+
+11092023 Turno Mañana: Normal
+11092023 Turno Tarde: Normal
+11092023 Turno Noche: Alta
+
+12092023 Turno Mañana: Alta
+12092023 Turno Tarde: Normal
+12092023 Turno Noche: Alta
+
+13092023 Turno Mañana: Normal
+13092023 Turno Tarde: Alta
+13092023 Turno Noche: Normal
+
+14092023 Turno Mañana: Normal
+14092023 Turno Tarde: Normal
+14092023 Turno Noche: Alta
+
+15092023 Turno Mañana: Normal
+15092023 Turno Tarde: Normal
+15092023 Turno Noche: Alta
+
+16092023 Turno Mañana: Normal
+16092023 Turno Tarde: Normal
+16092023 Turno Noche: Alta
+
+17092024 Turno Mañana: Baja
+17092024 Turno Tarde: Normal
+17092024 Turno Noche: Alta
+
+18092024 Turno Mañana: Normal
+18092024 Turno Tarde: Normal
+18092024 Turno Noche: Alta
+
+19092024 Turno Mañana: Baja
+19092024 Turno Tarde: Normal
+19092024 Turno Noche: Normal
+
+20092024 Turno Mañana: Normal
+20092024 Turno Tarde: Normal
+20092024 Turno Noche: Normal
+
+21092024 Turno Mañana: Normal
+21092024 Turno Tarde: Normal
+21092024 Turno Noche: Normal
+
+22092024 Turno Mañana: Normal
+22092024 Turno Tarde: Normal
+22092024 Turno Noche: Normal
+
+23092024 Turno Mañana: Normal
+23092024 Turno Tarde: Normal
+23092024 Turno Noche: Alta
+
+24092024 Turno Mañana: Baja
+24092024 Turno Tarde: Normal
+24092024 Turno Noche: Normal
+
+25092024 Turno Mañana: Alta
+25092024 Turno Tarde: Alta
+25092024 Turno Noche: Alta
+
+26092024 Turno Mañana: Baja
+26092024 Turno Tarde: Baja
+26092024 Turno Noche: Normal
+
+27092024 Turno Mañana: Normal
+27092024 Turno Tarde: Normal
+27092024 Turno Noche: Alta
+
+28092024 Turno Mañana: Normal
+28092024 Turno Tarde: Normal
+28092024 Turno Noche: Normal
+
+29092024 Turno Mañana: Normal
+29092024 Turno Tarde: Normal
+29092024 Turno Noche: Alta
+
+30092024 Turno Mañana: Normal
+30092024 Turno Tarde: Normal
+30092024 Turno Noche: Normal
+
